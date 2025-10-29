@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My MENU</title>
+</head>
+<body>
+<input type="text" placeholder="Food, Drinks, Dessert" id="meal">
+<button onclick="menu()">Show Menu</button>
+
+<h2 id="text"></h2>
+<h2 id="text1"></h2>
+<h2 id="text2"></h2>
+
+<script>
+    function menu() {
+        let foods = document.getElementById("meal").value;
+
+        switch(foods) {
+            case "Food":
+                document.getElementById("text").innerText = "Adobo";
+                document.getElementById("text").style.color = "blue";
+                document.getElementById("text").style.fontSize = "30px";
+                
+                document.getElementById("text1").innerText = "Fried Chicken";
+                document.getElementById("text2").innerText = "Sinigang";
+                break;
+                case "Drinks":
+                document.getElementById("text").innerText = "Coke";
+                document.getElementById("text1").innerText = "Iced Tea";
+                document.getElementById("text2").innerText = "Milk Tea";
+                break;
+                case "Dessert":
+                document.getElementById("text").innerText = "Ice Cream";
+                document.getElementById("text1").innerText = "Chocolate Cake";
+                document.getElementById("text2").innerText = "Donut";
+                break;
+
+            default:
+                document.getElementById("text").innerText = "Invalid input!";
+                document.getElementById("text1").innerText = "";
+                document.getElementById("text2").innerText = "";
+        }
+    }
+</script>
+
+</body>
+</html>
